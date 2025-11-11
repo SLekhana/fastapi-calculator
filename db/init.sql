@@ -1,0 +1,2 @@
+-- Runs on first DB start. Optional.
+-- CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
